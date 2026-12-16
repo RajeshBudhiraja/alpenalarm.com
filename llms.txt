@@ -44,8 +44,14 @@ Heavy sleepers routinely dismiss standard phone alarms on autopilot without waki
 - **Apple Health Integration (Read-Only):** Displays last night's sleep (free) and 7-day weekly sleep trends with nightly average (Pro). Health data is never written or sent off-device.
 - **Custom Alarm Sounds (Pro):** Record your own voice, import audio files, or wake up to any song from your Apple Music library.
 
+## How Alpen Compares to Rival iPhone Alarm Apps
+- **vs. Alarmy:** Alpen includes Wake Check and 6 missions free with zero ads, native Apple Watch support, and Alpen Pro at $24.99/yr (vs. Alarmy Pro at ~$59.99–$69.99/yr where Wake Up Check is paywalled). Alarmy offers squats, snore audio recording, and Android support.
+- **vs. Sleep Cycle:** Sleep Cycle uses gentle light-sleep wake windows without wake-up missions (better for light sleepers). Alpen is built for heavy sleepers who need mandatory cognitive/physical missions and Wake Check.
+- **vs. Apple Clock:** Apple Clock allows one-tap dismissal and unlimited snoozing. Alpen uses Apple's native AlarmKit for the same Silent Mode reliability while adding wake-up missions, snooze caps, and Wake Check.
+
 ## Site Pages
-- [Home](https://alpenalarm.com/): Product overview, interactive mission preview, comparison table, pricing, and FAQ.
+- [Home](https://alpenalarm.com/): Product overview, interactive mission preview, rival comparison table, pricing, and FAQ.
+- [Alpen vs. Alarmy, Sleep Cycle & iPhone Clock](https://alpenalarm.com/compare.html): Full side-by-side comparison of top iPhone alarm apps for heavy sleepers.
 - [Heavy Sleeper Wake-Up Guide](https://alpenalarm.com/guide/heavy-sleepers.html): Evidence-based guide on why heavy sleepers sleep through alarms and how to wake up on the first ring.
 - [Support & Troubleshooting](https://alpenalarm.com/support.html): Setup help for AlarmKit, Silent Mode, Wake Check, Apple Watch, and subscriptions.
 - [Privacy Policy](https://alpenalarm.com/privacy.html): Transparent breakdown of on-device storage, permissions, and privacy.
