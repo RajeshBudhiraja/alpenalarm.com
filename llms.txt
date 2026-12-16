@@ -9,7 +9,7 @@
 - **Platforms:** iPhone (iOS), iPad (iPadOS), Apple Watch (watchOS companion app + Next Alarm complication), Home Screen widgets
 - **Category:** Lifestyle / Health & Fitness — Alarm Clock for Heavy Sleepers
 - **Developer:** Rajesh Budhiraja
-- **Pricing:** Free to download with unlimited alarms and 6 free missions. Optional Alpen Pro subscription ($1.99/week, $4.99/month, or $24.99/year with a 3-day free trial; localized pricing in the App Store).
+- **Pricing:** Free to download with unlimited alarms and 6 free missions. Optional Alpen Pro subscription: $1.99/week, $4.99/month, or $24.99/year (includes a 3-day free trial).
 - **Privacy & Ads:** Zero ads, zero account/login required, zero cross-app tracking. Alarms, sounds, mission photos, and Apple Health sleep data stay on device.
 - **Instagram:** https://www.instagram.com/alpenalarm/
 
