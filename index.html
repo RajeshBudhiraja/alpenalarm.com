@@ -43,12 +43,36 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://alpenalarm.com/#organization",
+        "name": "AlpenAlarm",
+        "alternateName": "Alpen",
+        "url": "https://alpenalarm.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://alpenalarm.com/assets/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Rajesh Budhiraja"
+        },
+        "sameAs": [
+          "https://apps.apple.com/app/id6846815535",
+          "https://www.instagram.com/alpenalarm/"
+        ]
+      },
+      {
         "@type": "WebSite",
         "@id": "https://alpenalarm.com/#website",
         "url": "https://alpenalarm.com/",
         "name": "Alpen: Heavy Sleeper Alarm",
         "alternateName": "AlpenAlarm",
         "description": "Loud mission-based alarm clock for heavy sleepers on iPhone, iPad, and Apple Watch.",
+        "publisher": {
+          "@id": "https://alpenalarm.com/#organization"
+        },
         "inLanguage": "en-US"
       },
       {
@@ -100,6 +124,9 @@
           "@type": "Person",
           "name": "Rajesh Budhiraja"
         },
+        "publisher": {
+          "@id": "https://alpenalarm.com/#organization"
+        },
         "sameAs": [
           "https://apps.apple.com/app/id6846815535",
           "https://www.instagram.com/alpenalarm/"
@@ -111,18 +138,74 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is the best alarm clock app for heavy sleepers on iPhone?",
+            "name": "Does Alpen work when my iPhone is on Silent Mode?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Alpen is designed specifically for heavy sleepers on iPhone and Apple Watch. Unlike standard alarm clocks that you can silence half-asleep, Alpen rings through Silent Mode and Focus using Apple's AlarmKit and keeps ringing until you complete a wake-up mission like solving math problems, shaking your phone, or scanning a QR code in another room."
+              "text": "Yes. Alpen uses Apple's native AlarmKit framework so scheduled alarms ring out loud even when your iPhone's Silent Mode switch or Action button is set to silent."
             }
           },
           {
             "@type": "Question",
-            "name": "Does Alpen ring when my iPhone is on Silent Mode or Focus?",
+            "name": "Does Alpen work with Focus mode?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Alpen uses Apple's native AlarmKit framework so your alarms break through Silent Mode, Do Not Disturb, and Focus modes reliably without needing to leave the app open overnight."
+              "text": "Yes. Because Alpen schedules alarms through Apple's AlarmKit, alarms break through Sleep Focus, Do Not Disturb, and custom Focus modes as long as Alarms and Notifications permissions are enabled in iPhone Settings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the alarm work when the app is closed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You do not need to leave Alpen open overnight. Alarms are scheduled at the system level with Apple's AlarmKit, so they still fire even when Alpen is in the background or closed, provided your iPhone remains powered on."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use Alpen for free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Alpen Free includes unlimited alarms, 6 wake-up missions (Math, Shake, Memory, Tap, QR/Barcode, and Photo), Wake Check, snooze limits, the Apple Watch companion app, widgets, 2 sleep sounds, and last night's Apple Health sleep summary with zero ads. Optional Alpen Pro ($1.99/week, $4.99/month, or $24.99/year with a 3-day free trial) adds Steps and Typing missions, stacking up to 3 missions per alarm, custom sounds (voice, audio import, Apple Music), all 6 sleep sounds, and weekly Apple Health sleep trends."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Alpen available for Apple Watch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Alpen includes a native Apple Watch companion app (watchOS 11+) and a Next Alarm watch complication so you can check your upcoming alarm directly from your wrist at no extra cost."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Alpen collect personal data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alpen requires no account or login, shows no ads, and does no cross-app tracking. Your alarms, custom sounds, QR/barcodes, reference photos, and read-only Apple Health sleep data stay on your device. Only optional feedback you submit and anonymous, privacy-masked usage analytics (Microsoft Clarity, with feedback text, camera views, mission photos, and Health data masked on-device) leave your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I disable snooze?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. For any alarm in Alpen, you can turn snooze off completely or cap the maximum number of snoozes (default 3) and customize the snooze duration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I don't complete a mission?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While you are actively working on a mission, Alpen temporarily pauses the alarm sound so you can think clearly. If you stop interacting, put your phone down, or leave the mission unfinished, the alarm automatically resumes ringing until the mission is completed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Alpen support older iPhones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alpen relies on Apple's native AlarmKit framework for reliable Silent Mode and Focus ringing, which requires a modern iOS version. Very old iPhones that cannot run Apple's AlarmKit-supported iOS releases are not supported; check the Compatibility section on Alpen's App Store page to verify your device."
             }
           },
           {
@@ -131,46 +214,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Wake Check sends a confirmation check 3 minutes after you dismiss your alarm. If you do not confirm that you are still awake within 60 seconds, Alpen automatically starts ringing again so you cannot drift back to sleep."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Which wake-up missions are free in Alpen?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Alpen is free to download with unlimited alarms and 6 free wake-up missions: Math, Shake, Memory, Tap, QR / Barcode scan, and Photo. Wake Check, snooze limits, the Apple Watch app, widgets, two sleep sounds, and last night's Apple Health sleep summary are also free."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Alpen have ads or require creating an account?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Alpen has zero ads, requires no account or login, and performs no cross-app tracking. Your alarms, custom sounds, mission photos, and Apple Health data stay on your device."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Alpen work with Apple Watch?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Alpen includes a native Apple Watch companion app and a Next Alarm watch complication so you can check your upcoming alarm directly from your wrist."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What does Alpen Pro include and how much does it cost?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Alpen Pro adds the Steps and Typing missions, stacking up to 3 missions on one alarm, custom alarm sounds (record your voice, import audio, or pick a song from Apple Music), all 6 sleep sounds, and weekly Apple Health sleep stats. In the US, Alpen Pro is $1.99/week, $4.99/month, or $24.99/year with a 3-day free trial."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the alarm keep blaring while I am trying to solve a math problem?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Alpen pauses the alarm sound while you are actively solving your mission so you can think clearly, and immediately resumes ringing if you stop interacting."
             }
           }
         ]
@@ -190,11 +233,11 @@
       </a>
 
       <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="#how-it-works">How It Works</a>
         <a href="#missions">Missions</a>
-        <a href="#features">Features</a>
         <a href="#compare">Compare</a>
         <a href="#pricing">Pricing</a>
-        <a href="/guide/heavy-sleepers.html">Guide</a>
+        <a href="/learn/">Learn</a>
         <a href="/support.html">Support</a>
       </nav>
 
@@ -286,6 +329,109 @@
       </div>
     </section>
 
+    <!-- How Alpen Works (3-Step Flow) -->
+    <section id="how-it-works" class="section" style="padding-top:24px;">
+      <div class="container">
+        <div class="section-header centered">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>How Alpen works</div>
+          <h2>Three steps to break the snooze loop.</h2>
+          <p class="lead">
+            Built for heavy sleepers, chronic snoozers, and anyone who silences the default iPhone Clock app half-asleep.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Set your alarm</h3>
+            <p>Pick your wake time, repeat schedule, vibration, and snooze limit—or turn snooze off completely. Choose one mission free, or stack up to three in Pro.</p>
+            <div class="step-thumb">
+              <img src="/assets/01-alarms.webp" alt="Alpen main alarm list showing scheduled alarms with wake-up missions" width="760" height="1651" loading="lazy">
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Complete your wake-up mission</h3>
+            <p>Alpen rings through Silent Mode and Focus. Solve math, shake your phone, repeat a memory grid, or scan a barcode in another room. Sound pauses while you solve and resumes if you stop.</p>
+            <div class="step-thumb">
+              <img src="/assets/04-mission.webp" alt="Alpen dark-mode wake-up mission screen showing an arithmetic problem to dismiss the alarm" width="760" height="1651" loading="lazy">
+            </div>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Get out of bed and start your day</h3>
+            <p>Your brain and feet are already moving. Keep <strong>Wake Check</strong> enabled and Alpen checks in 3 minutes later—if you don’t confirm you’re awake within 60 seconds, it rings again.</p>
+            <div class="step-thumb">
+              <img src="/assets/02-missions.webp" alt="Alpen alarm configuration screen with Snooze disabled and Wake Check enabled" width="760" height="1651" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Wake-Up Challenge Selector -->
+    <section id="wake-up-selector" class="section" style="padding-top:20px;">
+      <div class="container">
+        <div class="section-header centered">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Find your setup</div>
+          <h2>What’s your biggest morning problem?</h2>
+          <p class="lead">
+            Pick the habit that trips you up most. We’ll recommend an Alpen configuration built for how you actually sleep.
+          </p>
+        </div>
+
+        <div class="selector-shell">
+          <div class="selector-options" role="group" aria-label="Select your biggest morning problem">
+            <button type="button" class="selector-btn" data-problem="snooze" aria-pressed="true">
+              <span>I keep hitting snooze.</span>
+              <span class="selector-btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="selector-btn" data-problem="loud" aria-pressed="false">
+              <span>I sleep through loud alarms.</span>
+              <span class="selector-btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="selector-btn" data-problem="autopilot" aria-pressed="false">
+              <span>I turn off alarms half-asleep.</span>
+              <span class="selector-btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="selector-btn" data-problem="bed" aria-pressed="false">
+              <span>I struggle to get out of bed.</span>
+              <span class="selector-btn-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="selector-result" aria-live="polite">
+            <div class="selector-result-header">
+              <span class="selector-result-tag">Recommended Alpen setup</span>
+              <span id="rec-badge" class="badge badge-free">Included in Alpen Free</span>
+            </div>
+            <h3 id="rec-title">Math Mission + Snooze Off + Wake Check</h3>
+            <p id="rec-why" class="selector-result-why">
+              Snoozing fragments your final minutes of sleep and deepens grogginess. Disabling snooze removes the negotiation, 3 medium math problems wake up your thinking brain, and Wake Check catches you if you lie back down.
+            </p>
+            <ul class="selector-config-list">
+              <li><span>Mission</span><strong id="rec-mission">Math · Medium (3 problems)</strong></li>
+              <li><span>Snooze / Volume</span><strong id="rec-snooze">Snooze Off (or max 1 snooze)</strong></li>
+              <li><span>Safety Net</span><strong id="rec-safety">Wake Check ON (3-min verify)</strong></li>
+            </ul>
+            <div class="selector-actions">
+              <a class="btn btn-primary" href="https://apps.apple.com/app/id6846815535" rel="noopener">
+                Try This Setup Free
+              </a>
+              <a class="btn btn-ghost btn-sm" href="#missions" style="background:rgba(255,255,255,0.08); color:var(--ink-light); border-color:rgba(255,255,255,0.14);">
+                Explore all 8 missions
+              </a>
+            </div>
+            <p id="rec-pro-tip" class="selector-note">
+              Want an extra layer? Alpen Pro lets you stack Math + Steps on the same alarm.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Missions + Live Interactive Math Mission (Basalt Slate Dark Section) -->
     <section id="missions" class="section dark-section">
       <div class="container">
@@ -301,7 +447,7 @@
           <div class="missions-grid">
             <article class="mission-card">
               <div class="mission-top">
-                <div class="mission-name"><span class="mission-icon" aria-hidden="true">f(x)</span> Math</div>
+                <div class="mission-name"><span class="mission-icon" aria-hidden="true">f(x)</span> <a href="/missions/math-alarm.html" style="text-decoration:underline; text-decoration-color:rgba(232,122,36,0.5); text-underline-offset:3px;">Math</a></div>
                 <span class="badge badge-free">Free</span>
               </div>
               <p>Solve 1–5 arithmetic problems, from quick sums (Easy) to multi-step multiplication and subtraction (Hard).</p>
@@ -333,7 +479,7 @@
 
             <article class="mission-card">
               <div class="mission-top">
-                <div class="mission-name"><span class="mission-icon" aria-hidden="true">⌗</span> QR / Barcode</div>
+                <div class="mission-name"><span class="mission-icon" aria-hidden="true">⌗</span> <a href="/missions/qr-code-alarm.html" style="text-decoration:underline; text-decoration-color:rgba(232,122,36,0.5); text-underline-offset:3px;">QR / Barcode</a></div>
                 <span class="badge badge-free">Free</span>
               </div>
               <p>Register any barcode or QR code in another room—like your toothpaste or coffee bag—and scan it to stop the alarm.</p>
@@ -500,14 +646,14 @@
       </div>
     </section>
 
-    <!-- Comparison Table (High-intent SEO & GEO comparison) -->
+    <!-- Comparison Table: Apple Clock vs. AlpenAlarm -->
     <section id="compare" class="section">
       <div class="container">
         <div class="section-header centered">
-          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>How Alpen compares</div>
-          <h2>Alpen vs. Alarmy, Mathe Alarm Clock, Sleep Cycle &amp; Apple Clock.</h2>
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Apple Clock vs. Alpen</div>
+          <h2>Why heavy sleepers outgrow the default iPhone Clock.</h2>
           <p class="lead">
-            Why heavy sleepers switch to Alpen: free Wake Check, 6 free missions, zero ads, native Apple Watch support, and less than half the price of Alarmy Pro.
+            Apple’s built-in Clock app is great for light sleepers—but a single tap silences it and snooze is unlimited. Alpen runs on Apple’s same native <strong>AlarmKit</strong> engine while adding wake-up missions, snooze caps, and Wake Check.
           </p>
         </div>
 
@@ -515,78 +661,114 @@
           <table class="compare-table">
             <thead>
               <tr>
-                <th scope="col">Feature</th>
-                <th scope="col" class="col-alpen">Alpen</th>
-                <th scope="col">Alarmy</th>
-                <th scope="col">Mathe Alarm Clock</th>
-                <th scope="col">Sleep Cycle</th>
-                <th scope="col">Apple Clock</th>
+                <th scope="col">Capability</th>
+                <th scope="col">Apple Clock (iPhone)</th>
+                <th scope="col" class="col-alpen">AlpenAlarm</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Wake-up missions</strong></td>
-                <td class="col-alpen">8 missions (6 free; stack up to 3 in Pro)</td>
-                <td>Select free; multi-missions &amp; extras paywalled</td>
-                <td>Math only</td>
-                <td>None (gentle wake window)</td>
-                <td>None (single tap to stop)</td>
+                <td><strong>Standard alarms</strong></td>
+                <td class="cmp-yes">Yes (recurring schedules, labels, vibration)</td>
+                <td class="col-alpen cmp-yes">Yes (unlimited alarms, schedules, vibration, volume ramp, one-tap quick alarm)</td>
               </tr>
               <tr>
-                <td><strong>Wake Check (post-dismiss verify)</strong></td>
-                <td class="col-alpen">Free (3 min check)</td>
-                <td>Paywalled (Alarmy Pro)</td>
-                <td>No</td>
-                <td>No</td>
-                <td>No</td>
+                <td><strong>Silent Mode &amp; Focus reliability</strong></td>
+                <td class="cmp-yes">Yes (native iOS)</td>
+                <td class="col-alpen cmp-yes">Yes (native Apple AlarmKit)</td>
               </tr>
               <tr>
-                <td><strong>Yearly Pro price (US)</strong></td>
-                <td class="col-alpen">$24.99 / year (3-day trial)</td>
-                <td>$59.99–$69.99 / year</td>
-                <td>Ad-supported + IAP</td>
-                <td>$39.99+ / year</td>
-                <td>Free</td>
+                <td><strong>Math challenges</strong></td>
+                <td class="cmp-no">No</td>
+                <td class="col-alpen cmp-yes">Yes — Easy, Medium &amp; Hard (1–5 problems) · Free</td>
               </tr>
               <tr>
-                <td><strong>Ads &amp; morning pop-ups</strong></td>
-                <td class="col-alpen">Zero ads, ever</td>
-                <td>Frequent upgrade &amp; promo prompts</td>
-                <td>Banner &amp; interstitial ads</td>
-                <td>Trial / upgrade prompts</td>
-                <td>No</td>
+                <td><strong>QR / Barcode missions</strong></td>
+                <td class="cmp-no">No</td>
+                <td class="col-alpen cmp-yes">Yes — scan a registered code in another room · Free</td>
               </tr>
               <tr>
-                <td><strong>Rings on Silent Mode &amp; Focus</strong></td>
-                <td class="col-alpen">Yes (native Apple AlarmKit)</td>
-                <td>Yes</td>
-                <td>Basic notification / audio</td>
-                <td>Yes</td>
-                <td>Yes</td>
+                <td><strong>Memory challenges</strong></td>
+                <td class="cmp-no">No</td>
+                <td class="col-alpen cmp-yes">Yes — 3×3, 4×4 &amp; 5×5 tile pattern grids (1–3 rounds) · Free</td>
               </tr>
               <tr>
-                <td><strong>Apple Watch app &amp; complication</strong></td>
-                <td class="col-alpen">Yes, included free</td>
-                <td>No native Watch app</td>
-                <td>No</td>
-                <td>Yes</td>
-                <td>Yes</td>
+                <td><strong>Multiple alarm missions</strong></td>
+                <td class="cmp-no">No (single tap to stop)</td>
+                <td class="col-alpen cmp-yes">8 total missions (6 free); stack up to 3 missions per alarm in Pro</td>
               </tr>
               <tr>
-                <td><strong>Privacy &amp; Account</strong></td>
-                <td class="col-alpen">No account · On-device storage</td>
-                <td>Account / cloud sync</td>
-                <td>Ad SDK tracking on free tier</td>
-                <td>Account for cloud backup</td>
-                <td>On-device</td>
+                <td><strong>Wake-up confirmation</strong></td>
+                <td class="cmp-no">No</td>
+                <td class="col-alpen cmp-yes">Yes — Wake Check verifies you’re awake 3 min after dismissal · Free</td>
+              </tr>
+              <tr>
+                <td><strong>Snooze controls</strong></td>
+                <td class="cmp-no">On or Off only (unlimited snoozes when on)</td>
+                <td class="col-alpen cmp-yes">Turn snooze off, cap max snoozes, or adjust snooze minutes · Free</td>
+              </tr>
+              <tr>
+                <td><strong>Free &amp; premium features</strong></td>
+                <td>100% free, built into iOS</td>
+                <td class="col-alpen"><strong>Free:</strong> Unlimited alarms, 6 missions, Wake Check, Watch app, 2 sleep sounds, no ads.<br><strong>Pro ($24.99/yr):</strong> Steps &amp; Typing missions, 3-mission stacking, custom sounds (voice/audio/Apple Music), all 6 sleep sounds, weekly Apple Health trends.</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <p style="text-align:center; margin-top:22px; font-size:0.95rem; color:var(--fog-slate);">
-          See the full head-to-head breakdown: <a href="/compare.html" style="color:#B85A10; font-weight:600; text-decoration:underline; text-underline-offset:3px;">Alpen vs. Alarmy, Mathe Alarm Clock, Sleep Cycle &amp; Apple Clock →</a>
-        </p>
+        <div class="section-cta-row">
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6846815535" rel="noopener">Download Alpen Free</a>
+          <a class="btn btn-ghost" href="/compare.html">Compare Alpen vs. Alarmy &amp; Sleep Cycle →</a>
+          <a class="btn btn-ghost" href="/learn/alarmy-vs-alpen.html">Read Alarmy vs. Alpen →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy & Reliability Section -->
+    <section id="privacy-reliability" class="section" style="padding-top:16px;">
+      <div class="container">
+        <div class="section-header centered">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Privacy &amp; reliability</div>
+          <h2>Built to ring on time—and stay out of your data.</h2>
+          <p class="lead">
+            An alarm app should be dependable at 6 AM and transparent about how it works on your iPhone.
+          </p>
+        </div>
+
+        <div class="trust-grid">
+          <article class="trust-card">
+            <h3>No account required</h3>
+            <p>Download Alpen and set your first alarm in seconds. There is no account creation, email wall, or cloud sync login.</p>
+          </article>
+
+          <article class="trust-card">
+            <h3>Zero ads &amp; no cross-app tracking</h3>
+            <p>Alpen never shows banner ads, morning pop-ups, or ad trackers. We use anonymous, privacy-masked usage analytics (Microsoft Clarity) solely to improve stability—feedback text, camera views, mission photos, and Apple Health data are masked on-device.</p>
+          </article>
+
+          <article class="trust-card">
+            <h3>On-device data handling</h3>
+            <p>Your alarms, labels, custom voice recordings, QR/barcodes, Photo mission references, and read-only Apple Health sleep data remain stored locally on your device.</p>
+          </article>
+        </div>
+
+        <div class="permissions-bar">
+          <h3>Reliability, iOS limitations &amp; permissions</h3>
+          <p class="permissions-note" style="margin-bottom:12px;">
+            Alpen schedules alarms with Apple’s native <strong>AlarmKit</strong> so they ring reliably through Silent Mode, Focus, and when the app is closed. Because iOS controls hardware power and system permissions, your iPhone must stay powered on overnight, <strong>Alarms</strong> and <strong>Notifications</strong> must remain enabled in iPhone Settings, and AlarmKit requires a supported modern iOS version.
+          </p>
+          <ul class="permissions-chips" aria-label="Permissions used by Alpen">
+            <li><strong>Alarms &amp; Notifications</strong> — Required for ringing &amp; Wake Check</li>
+            <li><strong>Camera</strong> — Optional (QR / Barcode &amp; Photo missions only)</li>
+            <li><strong>Microphone</strong> — Optional (recording a custom voice alarm)</li>
+            <li><strong>Motion &amp; Fitness</strong> — Optional (Steps mission only)</li>
+            <li><strong>Apple Health (Read-only)</strong> — Optional (Sleep tab stats)</li>
+            <li><strong>Apple Music</strong> — Optional (waking to a song in Pro)</li>
+          </ul>
+          <p class="permissions-note">
+            Every optional permission is requested only if you turn on that specific feature. Read the full <a href="/privacy.html" style="color:#B85A10; font-weight:600; text-decoration:underline;">Privacy Policy</a> or <a href="/support.html" style="color:#B85A10; font-weight:600; text-decoration:underline;">Setup &amp; Troubleshooting Guide</a>.
+          </p>
+        </div>
       </div>
     </section>
 
@@ -648,44 +830,72 @@
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>Does Alpen ring when my iPhone is on Silent Mode or Focus?</summary>
+            <summary>Does Alpen work when my iPhone is on Silent Mode?</summary>
             <div class="faq-answer">
-              <p>Yes. Alpen uses Apple’s native AlarmKit framework so alarms break through Silent Mode, Do Not Disturb, and Focus modes reliably—without forcing you to leave the app open overnight.</p>
+              <p>Yes. Alpen uses Apple’s native <strong>AlarmKit</strong> framework so scheduled alarms ring out loud even when your iPhone’s Silent Mode switch or Action button is set to silent.</p>
             </div>
           </details>
 
           <details class="faq-item">
-            <summary>What is Wake Check and how does it work?</summary>
+            <summary>Does Alpen work with Focus mode?</summary>
             <div class="faq-answer">
-              <p>Wake Check protects against climbing back into bed after dismissing an alarm. Three minutes after you finish your mission, Alpen asks you to confirm you’re still awake. If you don’t confirm within 60 seconds, the alarm starts ringing again automatically.</p>
+              <p>Yes. Because Alpen schedules alarms through Apple’s AlarmKit, alarms break through Sleep Focus, Do Not Disturb, and custom Focus modes reliably as long as <strong>Alarms</strong> and <strong>Notifications</strong> permissions are enabled in iPhone Settings.</p>
             </div>
           </details>
 
           <details class="faq-item">
-            <summary>Does the alarm keep blaring while I’m solving math problems?</summary>
+            <summary>Does the alarm work when the app is closed?</summary>
             <div class="faq-answer">
-              <p>No. Alpen goes quiet while you actively work through your wake-up mission so you can think clearly. If you stop interacting or put your phone down, the alarm comes straight back.</p>
+              <p>Yes. You do not need to keep Alpen open overnight. Alarms are scheduled with iOS via AlarmKit, so they still fire when Alpen is in the background or closed—as long as your iPhone stays powered on.</p>
             </div>
           </details>
 
           <details class="faq-item">
-            <summary>Which wake-up missions are free?</summary>
+            <summary>Can I use Alpen for free?</summary>
             <div class="faq-answer">
-              <p>Six missions are completely free with unlimited alarms: Math, Shake, Memory, Tap, QR / Barcode scan, and Photo. Wake Check, snooze limits, Apple Watch support, widgets, two sleep sounds, and last night’s Apple Health summary are also free.</p>
+              <p>Yes. <strong>Alpen Free</strong> includes unlimited alarms, 6 wake-up missions (Math, Shake, Memory, Tap, QR / Barcode, and Photo), Wake Check, snooze limits, the Apple Watch app, Home Screen widgets, 2 sleep sounds, and last night’s Apple Health sleep summary—with zero ads. Optional <strong>Alpen Pro</strong> ($1.99/week, $4.99/month, or $24.99/year with a 3-day free trial) adds Steps and Typing missions, stacking up to 3 missions per alarm, custom sounds (voice, audio import, Apple Music), all 6 sleep sounds, and weekly Apple Health sleep trends.</p>
             </div>
           </details>
 
           <details class="faq-item">
-            <summary>Does Alpen show ads or require an account?</summary>
+            <summary>Is Alpen available for Apple Watch?</summary>
             <div class="faq-answer">
-              <p>Never. There are zero ads, no account or sign-up wall, and no cross-app tracking. Your alarms, sounds, mission photos, and Apple Health data stay on your device. See our <a href="/privacy.html" style="color:#B85A10; text-decoration:underline;">Privacy Policy</a> for full details.</p>
+              <p>Yes. Alpen includes a native Apple Watch companion app (watchOS 11+) and a <strong>Next Alarm</strong> watch face complication at no extra cost, so you can check your upcoming alarm from your wrist.</p>
             </div>
           </details>
 
           <details class="faq-item">
-            <summary>Does Alpen work with Apple Watch and iPad?</summary>
+            <summary>Does Alpen collect personal data?</summary>
             <div class="faq-answer">
-              <p>Yes. Alpen runs natively on iPhone and iPad, and includes an Apple Watch companion app and Next Alarm complication so you can check your next alarm right from your watch face.</p>
+              <p>Alpen requires no account or login, shows zero ads, and performs no cross-app tracking. Your alarms, custom sounds, QR/barcodes, reference photos, and read-only Apple Health sleep data stay on your device. Only optional feedback you submit and anonymous, privacy-masked usage analytics (Microsoft Clarity, with feedback text, camera views, mission photos, and Health data masked on-device) leave your device. Read our <a href="/privacy.html" style="color:#B85A10; text-decoration:underline;">Privacy Policy</a> for full details.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I disable snooze?</summary>
+            <div class="faq-answer">
+              <p>Yes. On any alarm in Alpen, you can turn snooze off completely, cap the maximum number of snoozes (default is 3), and customize the snooze interval.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What happens if I don’t complete a mission?</summary>
+            <div class="faq-answer">
+              <p>While you are actively working on your mission, Alpen pauses the alarm sound so you can think clearly. If you stop interacting, put your phone down, or leave the mission unfinished, the alarm automatically starts ringing again until you complete it.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does Alpen support older iPhones?</summary>
+            <div class="faq-answer">
+              <p>Alpen relies on Apple’s native <strong>AlarmKit</strong> framework for Silent Mode and Focus reliability, which requires a modern iOS version. Very old iPhones that cannot run Apple’s AlarmKit-supported iOS releases are not supported—check the <strong>Compatibility</strong> section on <a href="https://apps.apple.com/app/id6846815535" rel="noopener" style="color:#B85A10; text-decoration:underline;">Alpen’s App Store page</a> to confirm your device.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What is Wake Check and how does it prevent falling back asleep?</summary>
+            <div class="faq-answer">
+              <p>Wake Check sends a confirmation prompt <strong>3 minutes after you dismiss</strong> your alarm. If you do not confirm you are still awake within <strong>60 seconds</strong>, Alpen automatically starts ringing again so you cannot drift back to sleep.</p>
             </div>
           </details>
         </div>
@@ -725,8 +935,9 @@
           <h4>Product</h4>
           <ul>
             <li><a href="/#missions">Wake-Up Missions</a></li>
-            <li><a href="/#features">Features</a></li>
-            <li><a href="/#compare">Compare</a></li>
+            <li><a href="/missions/math-alarm.html">Math Alarm</a></li>
+            <li><a href="/missions/qr-code-alarm.html">QR / Barcode Alarm</a></li>
+            <li><a href="/missions/wake-check.html">Wake Check</a></li>
             <li><a href="/#pricing">Pricing</a></li>
           </ul>
         </div>
@@ -734,8 +945,10 @@
         <div class="footer-col">
           <h4>Resources</h4>
           <ul>
-            <li><a href="/compare.html">Alpen vs. Alarmy &amp; Rivals</a></li>
-            <li><a href="/guide/heavy-sleepers.html">Heavy Sleeper Guide</a></li>
+            <li><a href="/learn/">Learn Hub (All Guides)</a></li>
+            <li><a href="/learn/best-alarm-apps-for-heavy-sleepers.html">Best Alarm Apps for Heavy Sleepers</a></li>
+            <li><a href="/learn/alarmy-vs-alpen.html">Alarmy vs. Alpen</a></li>
+            <li><a href="/compare.html">Full Rival Comparison</a></li>
             <li><a href="/support.html">Support &amp; Troubleshooting</a></li>
             <li><a href="/llms.txt">llms.txt (AI Summary)</a></li>
           </ul>

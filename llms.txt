@@ -51,8 +51,19 @@ Heavy sleepers routinely dismiss standard phone alarms on autopilot without waki
 - **vs. Apple Clock:** Apple Clock allows one-tap dismissal and unlimited snoozing. Alpen uses Apple's native AlarmKit for the same Silent Mode reliability while adding wake-up missions, snooze caps, and Wake Check.
 
 ## Site Pages
-- [Home](https://alpenalarm.com/): Product overview, interactive mission preview, rival comparison table, pricing, and FAQ.
-- [Alpen vs. Alarmy, Sleep Cycle & iPhone Clock](https://alpenalarm.com/compare.html): Full side-by-side comparison of top iPhone alarm apps for heavy sleepers.
+- [Home](https://alpenalarm.com/): Product overview, 3-step explanation, interactive Wake-Up Challenge Selector, live Math mission preview, Apple Clock vs. Alpen comparison, Privacy & Reliability, pricing, and FAQ.
+- [Math Alarm Mission](https://alpenalarm.com/missions/math-alarm.html): Free Easy/Medium/Hard math alarm clock for iPhone with live demo.
+- [QR & Barcode Alarm Mission](https://alpenalarm.com/missions/qr-code-alarm.html): Free out-of-bed barcode/QR scanning alarm mission for iPhone.
+- [Wake Check](https://alpenalarm.com/missions/wake-check.html): Free 3-minute post-dismissal verification that prevents falling back asleep.
+- [Learn Hub](https://alpenalarm.com/learn/): Educational guides on wake-up science, alarm apps, and morning habits.
+- [Best Alarm Apps for Heavy Sleepers](https://alpenalarm.com/learn/best-alarm-apps-for-heavy-sleepers.html): Factual comparison of iPhone alarm apps for heavy sleepers.
+- [Alarmy vs. Alpen](https://alpenalarm.com/learn/alarmy-vs-alpen.html): Side-by-side comparison of Alarmy and Alpen across missions, Wake Check, pricing, ads, Apple Watch, and privacy.
+- [Best Math Alarm Apps for iPhone](https://alpenalarm.com/learn/best-math-alarm-apps-for-iphone.html): Guide to iOS math alarm apps and difficulty calibration.
+- [How to Stop Hitting Snooze](https://alpenalarm.com/learn/how-to-stop-hitting-snooze.html): 5-step plan to break the snooze habit and reduce sleep inertia.
+- [Why Do I Sleep Through My Alarms?](https://alpenalarm.com/learn/why-do-i-sleep-through-my-alarms.html): 6 real causes of sleeping through alarms and practical fixes.
+- [How to Wake Up Early Consistently](https://alpenalarm.com/learn/how-to-wake-up-early-consistently.html): Circadian-friendly framework for consistent early mornings.
+- [How to Build a Better Morning Routine](https://alpenalarm.com/learn/how-to-build-a-better-morning-routine.html): Repeatable 20-minute morning sequence starting when the alarm stops.
+- [Alpen vs. Alarmy, Sleep Cycle & iPhone Clock](https://alpenalarm.com/compare.html): Full side-by-side comparison matrix of top iPhone alarm apps for heavy sleepers.
 - [Heavy Sleeper Wake-Up Guide](https://alpenalarm.com/guide/heavy-sleepers.html): Evidence-based guide on why heavy sleepers sleep through alarms and how to wake up on the first ring.
 - [Support & Troubleshooting](https://alpenalarm.com/support.html): Setup help for AlarmKit, Silent Mode, Wake Check, Apple Watch, and subscriptions.
 - [Privacy Policy](https://alpenalarm.com/privacy.html): Transparent breakdown of on-device storage, permissions, and privacy.

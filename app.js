@@ -16,6 +16,76 @@
     });
   }
 
+  // Interactive Wake-Up Challenge Selector
+  const selectorBtns = document.querySelectorAll(".selector-btn");
+  const recBadgeEl = document.getElementById("rec-badge");
+  const recTitleEl = document.getElementById("rec-title");
+  const recWhyEl = document.getElementById("rec-why");
+  const recMissionEl = document.getElementById("rec-mission");
+  const recSnoozeEl = document.getElementById("rec-snooze");
+  const recSafetyEl = document.getElementById("rec-safety");
+  const recProTipEl = document.getElementById("rec-pro-tip");
+
+  const recommendations = {
+    snooze: {
+      badge: "Included in Alpen Free",
+      title: "Math Mission + Snooze Off + Wake Check",
+      why: "Snoozing fragments your final minutes of sleep and deepens grogginess. Disabling snooze removes the negotiation, 3 medium math problems wake up your thinking brain, and Wake Check catches you if you lie back down.",
+      mission: "Math · Medium (3 problems)",
+      snooze: "Snooze Off (or max 1 snooze)",
+      safety: "Wake Check ON (3-min verify)",
+      proTip: "Want an extra layer? Alpen Pro lets you stack Math + Steps on the same alarm."
+    },
+    loud: {
+      badge: "Included in Alpen Free",
+      title: "Instant Full Volume + Shake Mission",
+      why: "Alpen rings through Silent Mode and Focus via Apple’s native AlarmKit. Setting volume ramp to 0 seconds with strong vibration pulls you out of deep sleep, and shaking your phone gets blood moving right away.",
+      mission: "Shake · 40–60 shakes",
+      snooze: "Instant loud (0s fade) + Vibration ON",
+      safety: "AlarmKit + Wake Check ON",
+      proTip: "Alpen Pro also lets you wake up to an Apple Music song, imported audio, or your own recorded voice."
+    },
+    autopilot: {
+      badge: "Included in Alpen Free",
+      title: "Memory Grid or Hard Math + Snooze Off",
+      why: "Standard alarms can be silenced in two seconds on motor autopilot before your prefrontal cortex wakes up. Repeating a 4×4 tile pattern or solving multi-step math requires conscious focus—and Alpen resumes ringing if you pause.",
+      mission: "Memory (4×4, 2 rounds) or Hard Math",
+      snooze: "Snooze Off",
+      safety: "Wake Check ON (3-min verify)",
+      proTip: "Need both brain and body engaged? Stack Shake + Math + Typing with Alpen Pro."
+    },
+    bed: {
+      badge: "Included in Alpen Free",
+      title: "QR / Barcode or Photo in Another Room",
+      why: "Once you stand up and walk into a lit room, the hardest 30 seconds of the morning are behind you. Register a barcode on your toothpaste or a photo of your bathroom sink so the alarm only stops when you leave bed.",
+      mission: "QR / Barcode or Photo (bathroom/kitchen)",
+      snooze: "Snooze Off",
+      safety: "Wake Check ON (stops crawling back)",
+      proTip: "Pair with the Steps mission (15–100 steps) in Alpen Pro to guarantee you stay on your feet."
+    }
+  };
+
+  if (selectorBtns.length && recTitleEl) {
+    selectorBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.problem;
+        const rec = recommendations[key];
+        if (!rec) return;
+
+        selectorBtns.forEach((b) => b.setAttribute("aria-pressed", "false"));
+        btn.setAttribute("aria-pressed", "true");
+
+        if (recBadgeEl) recBadgeEl.textContent = rec.badge;
+        recTitleEl.textContent = rec.title;
+        if (recWhyEl) recWhyEl.textContent = rec.why;
+        if (recMissionEl) recMissionEl.textContent = rec.mission;
+        if (recSnoozeEl) recSnoozeEl.textContent = rec.snooze;
+        if (recSafetyEl) recSafetyEl.textContent = rec.safety;
+        if (recProTipEl) recProTipEl.textContent = rec.proTip;
+      });
+    });
+  }
+
   // Interactive Math Mission Demo (mirrors WakeMission.swift MathProblem.make)
   const problemEl = document.getElementById("demo-problem");
   const inputEl = document.getElementById("demo-input");
