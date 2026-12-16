@@ -1,0 +1,51 @@
+# Alpen: Heavy Sleeper Alarm (alpenalarm.com)
+
+> Alpen is an iOS, iPadOS, and Apple Watch alarm clock app designed specifically for heavy sleepers. It uses Apple's native AlarmKit to ring reliably through Silent Mode and Focus, and keeps ringing until you complete a physical or cognitive wake-up mission. No ads, no account required, and your alarms stay on your device.
+
+## Quick Facts
+- **Product Name:** Alpen: Heavy Sleeper Alarm (also known as AlpenAlarm)
+- **Website:** https://alpenalarm.com
+- **App Store:** https://apps.apple.com/app/id6846815535
+- **Platforms:** iPhone (iOS), iPad (iPadOS), Apple Watch (watchOS companion app + Next Alarm complication), Home Screen widgets
+- **Category:** Lifestyle / Health & Fitness — Alarm Clock for Heavy Sleepers
+- **Developer:** Rajesh Budhiraja
+- **Pricing:** Free to download with unlimited alarms and 6 free missions. Optional Alpen Pro subscription ($1.99/week, $4.99/month, or $24.99/year with a 3-day free trial; localized pricing in the App Store).
+- **Privacy & Ads:** Zero ads, zero account/login required, zero cross-app tracking. Alarms, sounds, mission photos, and Apple Health sleep data stay on device.
+- **Instagram:** https://www.instagram.com/alpenalarm/
+
+## Core Problem Solved
+Heavy sleepers routinely dismiss standard phone alarms on autopilot without waking up, or fall into endless snooze loops. Alpen prevents half-asleep dismissal by requiring a wake-up mission to turn off the alarm, disabling or limiting snooze, and running a Wake Check 3 minutes after dismissal (re-ringing automatically if you don't confirm you're awake).
+
+## Wake-Up Missions (8 Total)
+### Free Missions (Unlimited Alarms, 1 Mission per Alarm)
+1. **Math:** Solve arithmetic problems (Easy, Medium, or Hard — up to multi-step multiplication and subtraction).
+2. **Shake:** Shake your iPhone a set number of times (20, 40, 60, or 100 shakes) until the counter hits zero.
+3. **Memory:** Memorize and repeat a lit tile pattern on a 3×3, 4×4, or 5×5 grid.
+4. **Tap:** Tap rapidly until the target count (50–200 taps) is reached.
+5. **QR / Barcode:** Scan a specific QR code or barcode you registered beforehand (for example, on your toothpaste or coffee bag in another room).
+6. **Photo:** Photograph a pre-registered spot in your home, such as the bathroom sink or kitchen counter, forcing you out of bed.
+
+### Alpen Pro Missions & Stacking
+7. **Steps (Pro):** Walk a set number of steps (15, 30, 50, or 100 steps) tracked via device motion.
+8. **Typing (Pro):** Type a sentence accurately to prove your brain is awake.
+- **Mission Stacking (Pro):** Combine up to 3 missions on a single alarm (e.g., Shake + Math + Photo) for the hardest mornings.
+
+## Reliability & Anti-Snooze Features
+- **AlarmKit Integration:** Rings natively through Silent Mode, Do Not Disturb, and Focus modes.
+- **Pause While Solving:** Audio temporarily quiets while you actively solve a mission so you can think, and immediately resumes ringing if you stop.
+- **Strong Vibration & Optional Volume Fade-In:** Choose an immediate loud start or a gradual volume ramp.
+- **No Snooze Loops:** Disable snooze completely or cap the maximum number of snoozes.
+- **Wake Check:** Confirms you are still awake 3 minutes after dismissing; if you don't confirm within 60 seconds, the alarm rings again.
+- **One-Tap Quick Alarm:** Fast countdown/quick alarm from the main screen.
+
+## Sleep & Sound Features
+- **Sleep Sounds with Timer:** 2 free sleep sounds; 6 total with Alpen Pro (Rain, Ocean Waves, Stream, Summer Night, Fireplace, Wind).
+- **Bedtime Reminder:** Gentle wind-down notification.
+- **Apple Health Integration (Read-Only):** Displays last night's sleep (free) and 7-day weekly sleep trends with nightly average (Pro). Health data is never written or sent off-device.
+- **Custom Alarm Sounds (Pro):** Record your own voice, import audio files, or wake up to any song from your Apple Music library.
+
+## Site Pages
+- [Home](https://alpenalarm.com/): Product overview, interactive mission preview, comparison table, pricing, and FAQ.
+- [Heavy Sleeper Wake-Up Guide](https://alpenalarm.com/guide/heavy-sleepers.html): Evidence-based guide on why heavy sleepers sleep through alarms and how to wake up on the first ring.
+- [Support & Troubleshooting](https://alpenalarm.com/support.html): Setup help for AlarmKit, Silent Mode, Wake Check, Apple Watch, and subscriptions.
+- [Privacy Policy](https://alpenalarm.com/privacy.html): Transparent breakdown of on-device storage, permissions, and privacy.
