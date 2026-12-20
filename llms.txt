@@ -1,20 +1,23 @@
-# Alpen: Heavy Sleeper Alarm (alpenalarm.com)
+# Alpen: Heavy Sleeper & Sunrise Alarm (alpenalarm.com)
 
-> Alpen is an iOS, iPadOS, and Apple Watch alarm clock app designed specifically for heavy sleepers. It uses Apple's native AlarmKit to ring reliably through Silent Mode and Focus, and keeps ringing until you complete a physical or cognitive wake-up mission. No ads, no account required, and your alarms stay on your device.
+> Alpen is an iOS, iPadOS, and Apple Watch alarm clock and morning lifestyle app designed specifically for heavy sleepers. It warms into an optional Alpenglow pre-wake sunrise before ringing reliably through Silent Mode and Focus via Apple's native AlarmKit, keeps ringing until you complete a physical or cognitive wake-up mission, bridges the post-alarm gap with a 3-minute Morning Ritual and free Wake Check, and tracks streaks up 9 real Alpine summits. Zero ads, no account required, and your data stays on your device.
 
 ## Quick Facts
 - **Product Name:** Alpen: Heavy Sleeper Alarm (also known as AlpenAlarm)
 - **Website:** https://alpenalarm.com
 - **App Store:** https://apps.apple.com/app/id6846815535
-- **Platforms:** iPhone (iOS), iPad (iPadOS), Apple Watch (watchOS companion app + Next Alarm complication), Home Screen widgets
-- **Category:** Lifestyle / Health & Fitness — Alarm Clock for Heavy Sleepers
+- **Platforms:** iPhone (iOS), iPad (iPadOS), Apple Watch (watchOS companion app + Next Alarm complication), iOS StandBy & Home Screen widgets
+- **Category:** Lifestyle / Health & Fitness — Heavy Sleeper & Sunrise Alarm Clock
 - **Developer:** Rajesh Budhiraja
-- **Pricing:** Free to download with unlimited alarms and 6 free missions. Optional Alpen Pro subscription: $1.99/week, $4.99/month, or $24.99/year (includes a 3-day free trial).
+- **Pricing:** Free to download with unlimited alarms, 4 free wake-up missions, free Wake Check, First-3-Minutes Morning Ritual, Alpenglow Pre-Wake Sunrise Nightstand, StandBy widgets, and Alpine Ascent share cards. Optional Alpen Pro subscription: $1.99/week, $4.99/month, or $24.99/year (includes a 3-day free trial).
 - **Privacy & Ads:** Zero ads, zero account/login required, zero cross-app tracking. Alarms, sounds, mission photos, and Apple Health sleep data stay on device.
 - **Instagram:** https://www.instagram.com/alpenalarm/
 
 ## Core Problem Solved
-Heavy sleepers routinely dismiss standard phone alarms on autopilot without waking up, or fall into endless snooze loops. Alpen prevents half-asleep dismissal by requiring a wake-up mission to turn off the alarm, disabling or limiting snooze, and running a Wake Check 3 minutes after dismissal (re-ringing automatically if you don't confirm you're awake).
+Heavy sleepers routinely dismiss standard phone alarms on autopilot without waking up, fall into endless snooze loops, or crawl back under the covers right after solving a puzzle. Alpen solves all three stages:
+1. **Before the ring:** Optional Alpenglow Nightstand warms your charging bedside screen into golden dawn light 5–20 minutes before your alarm fires.
+2. **At the ring:** Mandatory cognitive or out-of-bed wake-up mission + snooze off/capped via native Apple AlarmKit.
+3. **First 3 minutes after dismissal:** Customizable First-3-Minutes Morning Ritual checklist + 3-minute Wake Check (automatically re-ringing if you don't confirm you're awake) + real-photo Alpine summit progression.
 
 ## Wake-Up Missions (8 Total)
 ### Free Missions (Unlimited Alarms, 1 Mission per Alarm)
@@ -22,21 +25,21 @@ Heavy sleepers routinely dismiss standard phone alarms on autopilot without waki
 2. **Shake:** Shake your iPhone a set number of times (20, 40, 60, or 100 shakes) until the counter hits zero.
 3. **Memory:** Memorize and repeat a lit tile pattern on a 3×3, 4×4, or 5×5 grid.
 4. **Tap:** Tap rapidly until the target count (50–200 taps) is reached.
-5. **QR / Barcode:** Scan a specific QR code or barcode you registered beforehand (for example, on your toothpaste or coffee bag in another room).
-6. **Photo:** Photograph a pre-registered spot in your home, such as the bathroom sink or kitchen counter, forcing you out of bed.
 
 ### Alpen Pro Missions & Stacking
+5. **QR / Barcode (Pro):** Scan a specific QR code or barcode you registered beforehand (for example, on your toothpaste or coffee bag in another room).
+6. **Photo (Pro):** Photograph a pre-registered spot in your home, such as the bathroom sink or kitchen counter, forcing you out of bed.
 7. **Steps (Pro):** Walk a set number of steps (15, 30, 50, or 100 steps) tracked via device motion.
 8. **Typing (Pro):** Type a sentence accurately to prove your brain is awake.
 - **Mission Stacking (Pro):** Combine up to 3 missions on a single alarm (e.g., Shake + Math + Photo) for the hardest mornings.
 
-## Reliability & Anti-Snooze Features
+## Morning Lifestyle, Nightstand & Anti-Snooze Features
 - **AlarmKit Integration:** Rings natively through Silent Mode, Do Not Disturb, and Focus modes.
 - **Pause While Solving:** Audio temporarily quiets while you actively solve a mission so you can think, and immediately resumes ringing if you stop.
-- **Strong Vibration & Optional Volume Fade-In:** Choose an immediate loud start or a gradual volume ramp.
-- **No Snooze Loops:** Disable snooze completely or cap the maximum number of snoozes.
-- **Wake Check:** Confirms you are still awake 3 minutes after dismissing; if you don't confirm within 60 seconds, the alarm rings again.
-- **One-Tap Quick Alarm:** Fast countdown/quick alarm from the main screen.
+- **Wake Check (Free):** Confirms you are still awake 3 minutes after dismissing; if you don't confirm within 60 seconds, the alarm rings again.
+- **First-3-Minutes Morning Ritual (Free):** Interactive post-dismissal checklist (drink water, open blinds, leave bedroom, or custom steps) that confirms Wake Check early upon completion.
+- **Alpenglow Pre-Wake Sunrise Nightstand & iOS StandBy Widget (Free):** Low-glare bedside clock that blooms into warm golden sunrise light 5–20 minutes before your alarm rings, plus a dedicated Nightstand & Summit StandBy widget.
+- **9 Real-Photo Alpine Summits & Weekend Streak Shield (Free):** Climb from Lauterbrunnen (795 m) to Rigi Kulm, Grindelwald First, Schilthorn, Jungfraujoch, Eiger, Matterhorn (4,478 m), Dufourspitze, and Mont Blanc (4,808 m), with story-ready real-photo share cards and a 1-day Weekend Streak Shield.
 
 ## Sleep & Sound Features
 - **Sleep Sounds with Timer:** 2 free sleep sounds; 6 total with Alpen Pro (Rain, Ocean Waves, Stream, Summer Night, Fireplace, Wind).
@@ -45,19 +48,20 @@ Heavy sleepers routinely dismiss standard phone alarms on autopilot without waki
 - **Custom Alarm Sounds (Pro):** Record your own voice, import audio files, or wake up to any song from your Apple Music library.
 
 ## How Alpen Compares to Rival iPhone Alarm Apps
-- **vs. Alarmy:** Alpen includes Wake Check and 6 missions free with zero ads, native Apple Watch support, and Alpen Pro at $24.99/yr (less than half of Alarmy Pro at $59.99–$69.99/yr, where Wake Up Check is paywalled and there is no native Apple Watch app).
-- **vs. Mathe Alarm Clock:** Mathe Alarm Clock only offers math with ads on the free tier. Alpen includes Easy/Medium/Hard Math plus 7 more missions, free Wake Check, Apple Watch, sleep sounds, and zero ads.
-- **vs. Sleep Cycle:** Sleep Cycle ($39.99+/yr) uses gentle light-sleep wake windows without wake-up missions, making it easy for heavy sleepers to dismiss half-asleep. Alpen enforces mandatory missions, snooze caps, and a 3-minute Wake Check.
-- **vs. Apple Clock:** Apple Clock allows one-tap dismissal and unlimited snoozing. Alpen uses Apple's native AlarmKit for the same Silent Mode reliability while adding wake-up missions, snooze caps, and Wake Check.
+- **vs. Alarmy:** Alpen includes Wake Check, the First-3-Minutes Morning Ritual, Alpenglow Sunrise Nightstand, native Apple Watch & StandBy support, and 4 missions free with zero ads—and Alpen Pro is $24.99/yr (less than half of Alarmy Pro at $59.99–$69.99/yr, where Wake Up Check is paywalled and the free tier shows morning ads).
+- **vs. Mathe Alarm Clock:** Mathe Alarm Clock only offers math with ads on the free tier. Alpen includes Easy/Medium/Hard Math plus 7 more missions, free Wake Check, Alpenglow Nightstand, Apple Watch, sleep sounds, and zero ads.
+- **vs. Sleep Cycle:** Sleep Cycle ($39.99+/yr) uses gentle light-sleep wake windows without wake-up missions, making it easy for heavy sleepers to dismiss half-asleep. Alpen combines a gentle Alpenglow pre-wake sunrise with mandatory wake-up missions, snooze caps, and a 3-minute Wake Check.
+- **vs. Apple Clock:** Apple Clock allows one-tap dismissal and unlimited snoozing. Alpen uses Apple's native AlarmKit for the same Silent Mode reliability while adding pre-wake sunrise light, wake-up missions, snooze caps, and Wake Check.
 
 ## Site Pages
-- [Home](https://alpenalarm.com/): Product overview, 3-step explanation, interactive Wake-Up Challenge Selector, live Math mission preview, Apple Clock vs. Alpen comparison, Privacy & Reliability, pricing, and FAQ.
+- [Home](https://alpenalarm.com/): Product overview, 3-step explanation, interactive Wake-Up Challenge Selector, live Math mission preview, Alpenglow Nightstand showcase, Apple Clock vs. Alpen comparison, Privacy & Reliability, pricing, and FAQ.
+- [Sunrise Alarm & Alpenglow Nightstand](https://alpenalarm.com/missions/sunrise-alarm.html): Free 5–20 minute pre-wake dawn simulator and iOS StandBy nightstand clock for iPhone.
 - [Math Alarm Mission](https://alpenalarm.com/missions/math-alarm.html): Free Easy/Medium/Hard math alarm clock for iPhone with live demo.
-- [QR & Barcode Alarm Mission](https://alpenalarm.com/missions/qr-code-alarm.html): Free out-of-bed barcode/QR scanning alarm mission for iPhone.
-- [Wake Check](https://alpenalarm.com/missions/wake-check.html): Free 3-minute post-dismissal verification that prevents falling back asleep.
+- [QR & Barcode Alarm Mission](https://alpenalarm.com/missions/qr-code-alarm.html): Out-of-bed barcode/QR scanning alarm mission for iPhone (Alpen Pro, 3-day free trial).
+- [Wake Check & Morning Ritual](https://alpenalarm.com/missions/wake-check.html): Free 3-minute post-dismissal verification and First-3-Minutes Morning Ritual checklist.
 - [Learn Hub](https://alpenalarm.com/learn/): Educational guides on wake-up science, alarm apps, and morning habits.
 - [Best Alarm Apps for Heavy Sleepers](https://alpenalarm.com/learn/best-alarm-apps-for-heavy-sleepers.html): Factual comparison of iPhone alarm apps for heavy sleepers.
-- [Alarmy vs. Alpen](https://alpenalarm.com/learn/alarmy-vs-alpen.html): Side-by-side comparison of Alarmy and Alpen across missions, Wake Check, pricing, ads, Apple Watch, and privacy.
+- [Alarmy vs. Alpen](https://alpenalarm.com/learn/alarmy-vs-alpen.html): Side-by-side comparison of Alarmy and Alpen across missions, Wake Check, sunrise nightstand, pricing, ads, Apple Watch, and privacy.
 - [Best Math Alarm Apps for iPhone](https://alpenalarm.com/learn/best-math-alarm-apps-for-iphone.html): Guide to iOS math alarm apps and difficulty calibration.
 - [How to Stop Hitting Snooze](https://alpenalarm.com/learn/how-to-stop-hitting-snooze.html): 5-step plan to break the snooze habit and reduce sleep inertia.
 - [Why Do I Sleep Through My Alarms?](https://alpenalarm.com/learn/why-do-i-sleep-through-my-alarms.html): 6 real causes of sleeping through alarms and practical fixes.

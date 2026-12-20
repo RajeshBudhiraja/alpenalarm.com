@@ -55,13 +55,14 @@
       proTip: "Need both brain and body engaged? Stack Shake + Math + Typing with Alpen Pro."
     },
     bed: {
-      badge: "Included in Alpen Free",
+      badge: "Alpen Pro · 3-Day Free Trial",
+      isPro: true,
       title: "QR / Barcode or Photo in Another Room",
       why: "Once you stand up and walk into a lit room, the hardest 30 seconds of the morning are behind you. Register a barcode on your toothpaste or a photo of your bathroom sink so the alarm only stops when you leave bed.",
       mission: "QR / Barcode or Photo (bathroom/kitchen)",
       snooze: "Snooze Off",
-      safety: "Wake Check ON (stops crawling back)",
-      proTip: "Pair with the Steps mission (15–100 steps) in Alpen Pro to guarantee you stay on your feet."
+      safety: "Wake Check ON + 3-Min Morning Ritual",
+      proTip: "Stack Shake + QR / Barcode + Steps in Alpen Pro to guarantee you stay on your feet."
     }
   };
 
@@ -75,7 +76,10 @@
         selectorBtns.forEach((b) => b.setAttribute("aria-pressed", "false"));
         btn.setAttribute("aria-pressed", "true");
 
-        if (recBadgeEl) recBadgeEl.textContent = rec.badge;
+        if (recBadgeEl) {
+          recBadgeEl.textContent = rec.badge;
+          recBadgeEl.className = rec.isPro ? "badge badge-pro" : "badge badge-free";
+        }
         recTitleEl.textContent = rec.title;
         if (recWhyEl) recWhyEl.textContent = rec.why;
         if (recMissionEl) recMissionEl.textContent = rec.mission;
