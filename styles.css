@@ -1468,6 +1468,36 @@ h3 {
 }
 
 /* Responsive */
+/* Contact */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.contact-card {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-md);
+  padding: 26px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--ink-dark);
+  text-decoration: none;
+  min-width: 0;
+}
+
+a.contact-card:hover { border-color: var(--alpenglow); }
+.contact-card strong { font-size: 1.02rem; overflow-wrap: break-word; }
+.contact-label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--alpenglow); }
+.contact-note { font-size: 0.9rem; color: var(--fog-slate); }
+
+@media (max-width: 720px) {
+  .contact-grid { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 960px) {
   .hero-grid,
   .missions-layout,
