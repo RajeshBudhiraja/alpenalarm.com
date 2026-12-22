@@ -56,13 +56,10 @@
 .app.big small{display:block; margin-top:14px; font-size:13px; color:var(--fog-slate)}
 .all-apps{margin:28px 0 0; text-align:center; font-weight:600; color:#B85A10}
 #apps{scroll-margin-top:110px}
-.from-ig{display:block; width:max-content; max-width:100%; margin-bottom:22px; padding:9px 16px; border-radius:999px; border:1px solid var(--alpenglow); background:var(--surface); font-size:14px; font-weight:600}
-.from-ig[hidden]{display:none}
 .app{box-shadow:var(--shadow-card)}
 .app h3{margin:0}
 .app a,.all-apps a{color:inherit; text-decoration:none}
 .app .btn-primary{color:#16181C}
-.from-ig{color:var(--ink-dark); text-decoration:none}
 @media (max-width:980px){ .apps,.app.big{grid-template-columns:1fr} .app.big .shelf{order:-1; height:auto; min-height:0} }
 @media (max-width:560px){ .app{padding:20px; gap:16px} .app.big .txt{padding:26px 24px 28px} }
   </style>
@@ -291,7 +288,6 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <!-- Shown only to people arriving from Instagram, where we post about our other apps. -->
-          <a class="from-ig" id="fromIg" href="#apps" hidden>📚 Here for Bookshelf? See our other apps ↓</a>
           <div class="eyebrow">
             <span class="eyebrow-dot" aria-hidden="true"></span>
             iPhone · iPad · Apple Watch
@@ -1102,10 +1098,6 @@
     </div>
   </footer>
 
-  <script>
-/* Instagram visitors get a shortcut to our other apps */
-if (/instagram\.com/.test(document.referrer) || /Instagram/.test(navigator.userAgent) || /^(ig|instagram)$/.test(new URLSearchParams(location.search).get('utm_source') || '')) document.getElementById('fromIg').hidden = false;
-  </script>
   <script src="/app.js" defer></script>
 </body>
 </html>
