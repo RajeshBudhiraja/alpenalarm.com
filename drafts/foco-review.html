@@ -19,15 +19,12 @@
     .facts { width: 100%; border-collapse: collapse; margin: 20px 0 28px; }
     .facts th, .facts td { text-align: left; vertical-align: top; padding: 12px 12px 12px 0; border-bottom: 1px solid var(--surface-border); font-size: .95rem; line-height: 1.5; }
     .facts th { width: 30%; font-weight: 600; }
-    .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0; }
-    .shots figure { margin: 0; }
-    .shots img { width: 100%; height: auto; border-radius: 18px; display: block; }
-    .shots figcaption { font-size: .85rem; color: var(--fog-slate); margin-top: 8px; line-height: 1.4; }
+    .wide { margin: 24px 0; }
+    .wide img { width: 100%; height: auto; border-radius: 18px; display: block; }
+    .wide figcaption { font-size: .85rem; color: var(--fog-slate); margin-top: 8px; line-height: 1.4; }
     .get-foco { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 8px; }
     @media (max-width: 640px) {
       .prose-card { padding: 28px 20px; }
-      .shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
-      .shots figure { flex: 0 0 68%; scroll-snap-align: start; }
     }
   </style>
 </head>
@@ -68,6 +65,8 @@
 
         <div class="callout"><p><strong>Short answer:</strong> <a href="https://www.tryfoco.com/" rel="noopener">FOCO</a> is a planner for the moment when you know what to do and still can't begin. You tell it the task, it suggests a few small steps with time estimates, and a timer keeps you on one step at a time. It costs $59 a year or $9 a month, and only the yearly plan has a free trial.</p></div>
 
+        <figure class="wide"><a href="https://www.tryfoco.com/" rel="noopener"><img src="/assets/reviews/foco-brain-dump.webp" width="1600" height="900" alt="FOCO turning one message into three separate tasks with days and times"></a><figcaption>One message becomes three tasks, each with a day or time. Image: FOCO.</figcaption></figure>
+
         <h2>FOCO at a glance</h2>
         <table class="facts"><tbody>
           <tr><th scope="row">What it is</th><td>An ADHD planner with AI task breakdown, a built-in calendar and a focus timer</td></tr>
@@ -81,17 +80,12 @@
 
         <h2>How does FOCO work?</h2>
         <ol>
-          <li><strong>Get the task out of your head.</strong> Type it, say it, or photograph a handwritten list.</li>
-          <li><strong>Let FOCO break it down.</strong> It suggests small steps, each with a time estimate. You can edit, reorder or add steps.</li>
-          <li><strong>Do one step.</strong> You see that step, a timer and FOCO's purple companion, with background sound if you want it.</li>
+          <li><strong>Get it out of your head.</strong> Type it, say it, or scan a handwritten list. If you mention several things at once, FOCO splits them into separate tasks and asks if it got them right.</li>
+          <li><strong>Break it down.</strong> Choose "Break down with AI" on a task and FOCO suggests small steps with time estimates. You can also add steps yourself.</li>
+          <li><strong>Press play.</strong> A focus timer runs with FOCO's purple companion on screen, plus background sound if you want it.</li>
         </ol>
-        <p>In FOCO's own example, "Make a new presentation" becomes five steps, and the first is just "Open presentation software", for three minutes. That's the idea in one line: make the first step too small to argue with.</p>
-        <div class="shots">
-          <figure><img src="/assets/reviews/foco-6.webp" width="600" height="1304" loading="lazy" alt="FOCO splitting a presentation task into five timed steps"><figcaption>One task becomes five timed steps.</figcaption></figure>
-          <figure><img src="/assets/reviews/foco-7.webp" width="600" height="1304" loading="lazy" alt="FOCO focus timer with its companion and a choice of sounds"><figcaption>The focus timer and its sounds.</figcaption></figure>
-          <figure><img src="/assets/reviews/foco-5.webp" width="600" height="1304" loading="lazy" alt="FOCO day view with tasks grouped by morning and anytime"><figcaption>The day view.</figcaption></figure>
-        </div>
-        <p class="prose-meta">Images: FOCO's App Store screenshots.</p>
+        <p>In an example from FOCO's App Store page, "Make a new presentation" becomes five steps, and the first is just "Open presentation software", for three minutes. That's the idea in one line: make the first step too small to argue with.</p>
+        <figure class="wide"><a href="https://www.tryfoco.com/" rel="noopener"><img src="/assets/reviews/foco-how-it-works.webp" width="1600" height="900" alt="Three FOCO screens: a spoken message turned into three tasks, a task menu with Break down with AI, and a five-minute focus timer"></a><figcaption>Say it, break it down, press play. Image: FOCO.</figcaption></figure>
 
         <h2>What was it like to use?</h2>
         <div class="todo"><strong>Rajesh to add:</strong> the device you used, the task you'd been putting off, the steps FOCO suggested, and whether you started it.</div>
