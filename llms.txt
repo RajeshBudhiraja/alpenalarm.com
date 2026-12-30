@@ -68,6 +68,7 @@ Heavy sleepers routinely dismiss standard phone alarms on autopilot without waki
 - [Why Do I Sleep Through My Alarms?](https://alpenalarm.com/learn/why-do-i-sleep-through-my-alarms.html): 6 real causes of sleeping through alarms and practical fixes.
 - [How to Wake Up Early Consistently](https://alpenalarm.com/learn/how-to-wake-up-early-consistently.html): Circadian-friendly framework for consistent early mornings.
 - [How to Build a Better Morning Routine](https://alpenalarm.com/learn/how-to-build-a-better-morning-routine.html): Repeatable 20-minute morning sequence starting when the alarm stops.
+- [FOCO Review](https://alpenalarm.com/learn/foco-review.html): Hands-on review of FOCO, an ADHD planner app that breaks tasks into small timed steps.
 - [Alpen vs. Alarmy, Sleep Cycle & iPhone Clock](https://alpenalarm.com/compare.html): Full side-by-side comparison matrix of top iPhone alarm apps for heavy sleepers.
 - [Heavy Sleeper Wake-Up Guide](https://alpenalarm.com/guide/heavy-sleepers.html): Evidence-based guide on why heavy sleepers sleep through alarms and how to wake up on the first ring.
 - [Support & Troubleshooting](https://alpenalarm.com/support.html): Setup help for AlarmKit, Silent Mode, Wake Check, Apple Watch, and subscriptions.
