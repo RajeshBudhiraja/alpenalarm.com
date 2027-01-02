@@ -67,6 +67,7 @@ Heavy sleepers routinely dismiss standard phone alarms on autopilot without waki
 - [How to Stop Hitting Snooze](https://alpenalarm.com/learn/how-to-stop-hitting-snooze.html): 5-step plan to break the snooze habit and reduce sleep inertia.
 - [Why Do I Sleep Through My Alarms?](https://alpenalarm.com/learn/why-do-i-sleep-through-my-alarms.html): 6 real causes of sleeping through alarms and practical fixes.
 - [iPhone Alarm Not Going Off or Too Quiet?](https://alpenalarm.com/learn/iphone-alarm-not-going-off.html): 7 things to check, from alarm volume and sound to Attention Aware Features, plus a two-minute test.
+- [How to Change the Snooze Time on iPhone](https://alpenalarm.com/learn/change-snooze-time-on-iphone.html): set a snooze of 1 to 15 minutes per alarm on iOS 26 or later, turn it off, and how long to choose.
 - [How to Wake Up Early Consistently](https://alpenalarm.com/learn/how-to-wake-up-early-consistently.html): Circadian-friendly framework for consistent early mornings.
 - [How to Build a Better Morning Routine](https://alpenalarm.com/learn/how-to-build-a-better-morning-routine.html): Repeatable 20-minute morning sequence starting when the alarm stops.
 - [FOCO Review](https://alpenalarm.com/learn/foco-review.html): Hands-on review of FOCO, an ADHD planner app that breaks tasks into small timed steps.
